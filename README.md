@@ -14,7 +14,7 @@ runtime Sentiment AnalyzeSentiment(string text) => ai """
 
 An `ai` expression is generated during compilation unless its function is marked `runtime`, in which case a model executes it when called.
 
-See [LANGUAGE.md](LANGUAGE.md) for the current language sketch.
+See [LANGUAGE.md](LANGUAGE.md) for the current language sketch and [PROTOTYPE.md](PROTOTYPE.md) for the proposed compiler and GitHub Copilot SDK integration.
 
 ## Status
 
